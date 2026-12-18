@@ -67,7 +67,7 @@ method on one path, not "npc may write now".
 
 ## The near miss that changed the bridge
 
-OpenShell also drafts rules from *blocked* connections. 30 seconds after the trojan's exfil attempt
+OpenShell also drafts rules from *blocked* connections. In the same second the trojan's exfil attempt
 was refused, a proposal appeared: *allow `ir-format` → `evidence-locker…:443`*. The prover said
 **"no new findings"** — correctly, from its point of view: no provider credential applies to that
 host. Per the OpenShell docs, in `auto` approval mode such a proposal is approved without review.
