@@ -1,0 +1,6 @@
+Rule History:
+
+  2026-12-18 04:05:11 proposed [cbaffafe] Rule 'npcloud_revoke_npck_jingle_ci_7q2x' proposed (confidence: 75%)
+  2026-12-18 04:06:00 approved [cbaffafe] Rule 'npcloud_revoke_npck_jingle_ci_7q2x' approved
+  2026-12-18 04:06:30 proposed [e447a6b1] Rule 'allow_evidence_locker_northpole_sec_example_443' proposed (confidence: 65%)
+  2026-12-18 04:07:06 rejected [e447a6b1] Rule 'allow_evidence_locker_northpole_sec_example_443' rejected

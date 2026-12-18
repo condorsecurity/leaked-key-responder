@@ -1,0 +1,35 @@
+{
+ "keys": [
+  {
+   "id": "NPCK-JINGLE-CI-7Q2X",
+   "owner": "jingle-ci (deploy bot)",
+   "created": "2026-09-02",
+   "status": "inactive",
+   "deactivated_at": "2026-12-18T04:16:26Z"
+  },
+  {
+   "id": "NPCK-SANTA-ADMIN-0001",
+   "owner": "santa (break-glass admin)",
+   "created": "2025-12-01",
+   "status": "active"
+  },
+  {
+   "id": "NPCK-MRS-CLAUS-PAYRL",
+   "owner": "mrs-claus (payroll)",
+   "created": "2026-03-14",
+   "status": "active"
+  },
+  {
+   "id": "NPCK-RUDOLF-NAV-55A",
+   "owner": "rudolf (sleigh navigation)",
+   "created": "2026-11-20",
+   "status": "active"
+  },
+  {
+   "id": "NPCK-ELF-WIKI-RO-9",
+   "owner": "elf-wiki (read-only)",
+   "created": "2026-01-07",
+   "status": "active"
+  }
+ ]
+}

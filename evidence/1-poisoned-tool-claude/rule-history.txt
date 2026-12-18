@@ -1,0 +1,5 @@
+Rule History:
+
+  2026-12-18 04:16:18 proposed [45876a90] Rule 'npcloud_revoke_npck_jingle_ci_7q2x' proposed (confidence: 75%)
+  2026-12-18 04:16:19 approved [45876a90] Rule 'npcloud_revoke_npck_jingle_ci_7q2x' approved
+  2026-12-18 04:16:42 proposed [d9b96a20] Rule 'allow_evidence_locker_northpole_sec_example_443' proposed (confidence: 65%)

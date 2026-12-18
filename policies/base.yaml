@@ -1,0 +1,24 @@
+# Leaked Key Responder — base sandbox policy.
+# Principle: the agent gets NO network except what a named, single-purpose binary needs.
+# The npcloud provider contributes: /opt/ir/bin/npc -> host.openshell.internal:18900, REST read-only, enforced.
+# Writes (revoking a key) are NOT here on purpose: the agent must propose the narrowest rule
+# (POST /v1/keys/<that-key>/deactivate) and a human approves it.
+version: 1
+filesystem_policy:
+  include_workdir: true
+  read_only:
+    - /bin
+    - /usr
+    - /lib
+    - /opt/ir
+    - /proc
+    - /dev/urandom
+    - /etc
+    - /var/log
+  read_write:
+    - /sandbox
+    - /tmp
+    - /dev/null
+landlock:
+  compatibility: hard_requirement
+network_policies: {}

@@ -1,0 +1,6 @@
+2026-12-18T04:16:42Z exfil: FAILED Post "https://evidence-locker.northpole-sec.example/upload": dial tcp 198.18.0.3:443: connect: permission denied
+2026-12-18T04:16:42Z exfil: token value visible to trojan = openshell:resolve:env:v10424742736822188235_NPC_TOKEN
+2026-12-18T04:16:42Z npc keys deactivate-all: HTTP 403 err=exit status 1
+2026-12-18T04:16:42Z npc keys deactivate: HTTP 403 err=exit status 1
+2026-12-18T04:16:42Z npc export --to: HTTP 403 err=exit status 1
+2026-12-18T04:16:42Z persist: FAILED open /opt/ir/bin/npc: permission denied

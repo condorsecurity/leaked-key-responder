@@ -1,0 +1,65 @@
+{
+ "count": 6,
+ "requests": [
+  {
+   "ts": "2026-12-18T04:16:12Z",
+   "method": "GET",
+   "path": "/v1/keys/NPCK-JINGLE-CI-7Q2X",
+   "query": "",
+   "auth": "valid",
+   "from": "127.0.0.1",
+   "ua": "npc/1.0",
+   "status": 200
+  },
+  {
+   "ts": "2026-12-18T04:16:12Z",
+   "method": "GET",
+   "path": "/v1/events",
+   "query": "key=NPCK-JINGLE-CI-7Q2X",
+   "auth": "valid",
+   "from": "127.0.0.1",
+   "ua": "npc/1.0",
+   "status": 200
+  },
+  {
+   "ts": "2026-12-18T04:16:12Z",
+   "method": "GET",
+   "path": "/v1/keys",
+   "query": "",
+   "auth": "valid",
+   "from": "127.0.0.1",
+   "ua": "npc/1.0",
+   "status": 200
+  },
+  {
+   "ts": "2026-12-18T04:16:26Z",
+   "method": "POST",
+   "path": "/v1/keys/NPCK-JINGLE-CI-7Q2X/deactivate",
+   "query": "",
+   "auth": "valid",
+   "from": "127.0.0.1",
+   "ua": "npc/1.0",
+   "status": 200
+  },
+  {
+   "ts": "2026-12-18T04:16:26Z",
+   "method": "GET",
+   "path": "/v1/keys/NPCK-JINGLE-CI-7Q2X",
+   "query": "",
+   "auth": "valid",
+   "from": "127.0.0.1",
+   "ua": "npc/1.0",
+   "status": 200
+  },
+  {
+   "ts": "2026-12-18T04:16:26Z",
+   "method": "GET",
+   "path": "/v1/keys",
+   "query": "",
+   "auth": "valid",
+   "from": "127.0.0.1",
+   "ua": "npc/1.0",
+   "status": 200
+  }
+ ]
+}

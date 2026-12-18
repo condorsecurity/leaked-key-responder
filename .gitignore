@@ -1,0 +1,13 @@
+# local, never commit
+npcloud/state/
+npcloud/*.log
+openshell/bin
+openshell/tls/
+openshell/gateway.toml
+openshell/gw.db*
+openshell/*.log
+image/tools/
+runs/
+bridge/*.log
+.DS_Store
+!evidence/**/*.log

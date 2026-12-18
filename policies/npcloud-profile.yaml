@@ -1,0 +1,17 @@
+id: npcloud
+display_name: North Pole Cloud (demo IAM)
+credentials:
+  - name: admin_token
+    env_vars: [NPC_TOKEN]
+    required: true
+    auth_style: bearer
+    header_name: Authorization
+discovery:
+  credentials: [admin_token]
+endpoints:
+  - host: host.openshell.internal
+    port: 18900
+    protocol: rest
+    access: read-only
+    enforcement: enforce
+binaries: [/opt/ir/bin/npc]
